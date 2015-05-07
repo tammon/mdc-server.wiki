@@ -1,0 +1,1 @@
+Welcome to the mdc-server wiki! This wiki explains the basic concept, structure and architecture of the project, as well as the documentation for the API functionalities. You can find further information here.
